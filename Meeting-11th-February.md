@@ -5,3 +5,6 @@
 - Sergio Riestra Iglesias
 - Raúl Núñez García
 - Francisco Manuel Fernández Suárez
+
+### Work done:
+Assignment of the documentation to work on for each student, in order to deliver it in two weeks.
