@@ -7,4 +7,5 @@
 - Francisco Manuel Fernández Suárez
 
 ### Work done:
-Assignment of the documentation to work on for each student, in order to deliver it in two weeks.
+Assignment of the documentation to work on for each student, in order to deliver it in two weeks and splitting it in two batches.
+
