@@ -4,3 +4,5 @@
 - Sergio Fernández López
 - Sergio Riestra Iglesias
 - Raúl Núñez García
+
+Duration of the meeting: 1 hour
