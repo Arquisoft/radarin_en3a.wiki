@@ -10,3 +10,4 @@
 ####  Duration of the meeting: 
 1 hour 
 ####  Work done:
+We learn how to use issues in order to make then during the during the course of application development.
