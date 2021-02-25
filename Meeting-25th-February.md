@@ -26,3 +26,6 @@ We revised all the first version of the documentation searching for errors and t
 - 9 Design Decisions. Add the react and the internacionalization
 - 10 Quality Requirements. Make it more specific to our application
 - 11 Risks and Technical Debts. This are general risk/debts we should add more when the application development starts
+
+
+We also talked that we need to add an issue per person in the group so the things that we contributed to the project are there.
