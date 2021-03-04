@@ -13,5 +13,5 @@ Contributors present:
 We talked about the technologies we are going to use while developing this app.
 * Defining web and mobile application features:  all the members
 * Front-end(login part): Francisco Manuel Fernández Suárez, Raúl Núñez García
-* Back-end(login part): Sergio Fernández López, Irene Bello Díaz
+* Back-end(login part): Sergio Fernández López, Irene Bello Díaz, Sergio Riestra Iglesias.
 * Add desing decisions to the documentation: Irene Bello Díaz
