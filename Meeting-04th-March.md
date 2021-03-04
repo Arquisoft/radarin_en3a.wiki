@@ -6,3 +6,7 @@ Contributors present:
     Sergio Riestra Iglesias
     Raúl Núñez García
     Francisco Manuel Fernández Suárez
+***
+####  Duration of the meeting:
+1 hour 
+####  Work done:
