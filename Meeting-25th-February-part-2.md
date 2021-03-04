@@ -15,7 +15,7 @@ We revised all the first version of the documentation searching for errors and t
 
 Delete question marks from all the parts
 
-1. Changed Randarin 0 to En3a.
+1. Changed Radarin 0 title to En3a.
 2. Included React
 3. Deleted redundancy of diagrams (from parts 3 and 5).
 5. Modify the building block view.
