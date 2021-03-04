@@ -10,3 +10,5 @@ Contributors present:
 ####  Duration of the meeting:
 1 hour 
 ####  Work done:
+Division in subgroups in order to do the work required for next week.
+Defining web and mobile application features:  all the members
