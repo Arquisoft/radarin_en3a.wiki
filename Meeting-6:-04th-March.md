@@ -10,5 +10,5 @@ Contributors present:
 ####  Duration of the meeting:
 1 hour 
 ####  Work done:
-Defining web and mobile application features:  all the members
-Front-end(login part): Francisco Manuel Fernández Suárez
+* Defining web and mobile application features:  all the members
+* Front-end(login part): Francisco Manuel Fernández Suárez
