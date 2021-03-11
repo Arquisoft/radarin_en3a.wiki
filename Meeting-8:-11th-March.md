@@ -12,3 +12,4 @@ Contributors present:
 ####  Work done:
 We talked about the work for the next week:
 * Raúl Núñez García: fixing styles in the webapp interface, adding map view and retrieving more information from the POD.
+* Armando Campa Martínez: redesign the full name logo, design and draw mockups for the visual interfaces, update parts 4 and 9 of the documentation. If possible, research into mongodb integration.
