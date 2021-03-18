@@ -14,6 +14,6 @@ We planned the work left until the next delivery:
 * Raúl Núñez García: adding location retrieval from the POD, location management and request from the device and extra functionalities for editing and seeing POD information.
 * Armando Campa Martínez: 
 * Francisco Manuel Fernández Suárez: i18n the application and have the functionalities of the webapp finish
-* Sergio Riestra Iglesias: Implement functionality on the mobile app.
-* Irene Bello Díaz: 
+* Sergio Riestra Iglesias: 
+* Irene Bello Díaz: Add the map in the mobile app, with the locations and that stuff
 * Sergio Fernández López: Launch server with database, connect app with server and database and create custom routes for the user management.
