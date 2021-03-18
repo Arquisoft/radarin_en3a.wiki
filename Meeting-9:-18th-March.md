@@ -8,7 +8,7 @@ Contributors present:
     Francisco Manuel Fernández Suárez
 ***
 ####  Duration of the meeting:
-1 hour 
+1 hour 20 minutes
 ####  Work done:
 We planned the work left until the next delivery:
 * Raúl Núñez García
