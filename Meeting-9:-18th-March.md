@@ -13,6 +13,6 @@ Contributors present:
 We planned the work left until the next delivery:
 * Raúl Núñez García
 * Armando Campa Martínez: 
-* Francisco Manuel Fernández Suárez: 
+* Francisco Manuel Fernández Suárez: i18n the application and have the functionalities of the webapp finish
 * Sergio Riestra Iglesias: 
 * Irene Bello Díaz: 
