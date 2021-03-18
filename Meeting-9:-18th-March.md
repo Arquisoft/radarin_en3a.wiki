@@ -16,3 +16,4 @@ We planned the work left until the next delivery:
 * Francisco Manuel Fernández Suárez: i18n the application and have the functionalities of the webapp finish
 * Sergio Riestra Iglesias: 
 * Irene Bello Díaz: 
+* Sergio Fernández López: Launch server with database, connect app with server and database and create custom routes for the user management.
