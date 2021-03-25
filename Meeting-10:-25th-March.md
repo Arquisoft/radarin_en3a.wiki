@@ -18,3 +18,4 @@ The decided work for this week is:
 
 * Armando Campa Martínez: start implementing and/or correcting tests
 * Francisco Manuel Fdez Suárez: finish the webapp and integrate the admin
+* Sergio Fernández López: join the restapi with the webapp and the mobile app, and any tests if needed.
