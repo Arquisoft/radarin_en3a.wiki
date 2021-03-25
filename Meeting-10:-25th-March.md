@@ -20,3 +20,4 @@ The decided work for this week is:
 * Francisco Manuel Fdez Suárez: finish the webapp and integrate the admin
 * Sergio Fernández López: join the restapi with the webapp and the mobile app, and any tests if needed.
 * Sergio Riestra Iglesias: Working on tests both for webapp and mobile app.
+* Irene Bello Díaz: Try the loging in the movile app
