@@ -11,4 +11,9 @@ Contributors present:
 50 minutes
 ####  Work done:
 We caught up with what everyone has done.
+
 We also decided how to manage administrator priviledged accounts.
+
+The decided work for this week is:
+
+* Armando Campa Martínez: start implementing and/or correcting tests
