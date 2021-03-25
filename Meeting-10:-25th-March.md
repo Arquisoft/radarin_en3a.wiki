@@ -10,3 +10,5 @@ Contributors present:
 ####  Duration of the meeting:
 50 minutes
 ####  Work done:
+We caught up with what everyone has done.
+We also decided how to manage administrator priviledged accounts.
