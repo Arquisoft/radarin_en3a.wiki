@@ -21,3 +21,4 @@ The decided work for this week is:
 * Sergio Fernández López: join the restapi with the webapp and the mobile app, and any tests if needed.
 * Sergio Riestra Iglesias: Working on tests both for webapp and mobile app.
 * Irene Bello Díaz: Try the loging in the movile app
+* Raúl Núñez García: work on the interaction between the POD and the webapp.
