@@ -20,6 +20,6 @@ Finally we talked about the work we are going to do this week:
 * Armando Campa Martínez: 
 * Francisco Manuel Fdez Suárez: 
 * Sergio Fernández López: 
-* Sergio Riestra Iglesias: 
+* Sergio Riestra Iglesias: Update and finsih unitary tests, fix the documentation and provide help in webapp if needed.
 * Irene Bello Díaz: fix the documentation explainig all that happened and help finishing the webapp and the integration with the rest api.
 * Raúl Núñez García: 
