@@ -18,7 +18,7 @@ We discussed how we are going to work this week and also how we are going to ach
 
 Finally we talked about the work we are going to do this week:
 * Armando Campa Martínez: 
-* Francisco Manuel Fdez Suárez: 
+* Francisco Manuel Fdez Suárez: Adding the admin management and join the web with the restapi
 * Sergio Fernández López: 
 * Sergio Riestra Iglesias: Update and finsih unitary tests, fix the documentation and provide help in webapp if needed.
 * Irene Bello Díaz: fix the documentation explainig all that happened and help finishing the webapp and the integration with the rest api.
