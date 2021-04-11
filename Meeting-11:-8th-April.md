@@ -22,4 +22,4 @@ Finally we talked about the work we are going to do this week:
 * Sergio Fernández López: 
 * Sergio Riestra Iglesias: Update and finsih unitary tests, fix the documentation and provide help in webapp if needed.
 * Irene Bello Díaz: fix the documentation explainig all that happened and help finishing the webapp and the integration with the rest api.
-* Raúl Núñez García: 
+* Raúl Núñez García: Add location editing option and include name for locations, general work in web app.
