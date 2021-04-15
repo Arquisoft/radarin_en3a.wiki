@@ -19,3 +19,5 @@ And we assigned the work to do:
 * Sergio Riestra Iglesias: work with the continuous retrieval of the locations
 * Irene Bello Díaz: implement notifications and do some research about the test
 * Raúl Núñez García: show users map and delete locations from the map
+
+Also we are all going to do comment in our part of the code.
