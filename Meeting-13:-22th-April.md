@@ -11,7 +11,7 @@ Contributors present:
 1 hour
 ####  Work done:
 We reviewed the work left for the project and we assigned the work to do for next week:
-* Armando Campa Martínez: 
+* Armando Campa Martínez: Keep on working on the help page, if possible, design more tests
 * Francisco Manuel Fdez Suárez: 
 * Sergio Fernández López: Research about cors to improve security in the restapi. Usability to put just user and login with solid (in principle),test:e2e
 * Sergio Riestra Iglesias: Improve code coverage through unitary tests.
