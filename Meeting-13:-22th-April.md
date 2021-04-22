@@ -13,7 +13,7 @@ Contributors present:
 We reviewed the work left for the project and we assigned the work to do for next week:
 * Armando Campa Martínez: 
 * Francisco Manuel Fdez Suárez: 
-* Sergio Fernández López:
+* Sergio Fernández López: Research about cors to improve security in the restapi. Usability to put just user and login with solid (in principle),test:e2e
 * Sergio Riestra Iglesias:
 * Irene Bello Díaz:
 * Raúl Núñez García: 
