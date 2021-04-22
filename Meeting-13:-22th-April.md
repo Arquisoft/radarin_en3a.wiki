@@ -14,6 +14,6 @@ We reviewed the work left for the project and we assigned the work to do for nex
 * Armando Campa Martínez: 
 * Francisco Manuel Fdez Suárez: 
 * Sergio Fernández López: Research about cors to improve security in the restapi. Usability to put just user and login with solid (in principle),test:e2e
-* Sergio Riestra Iglesias:
+* Sergio Riestra Iglesias: Improve code coverage through unitary tests.
 * Irene Bello Díaz:
 * Raúl Núñez García: investigate the Inrupt issue, webapp style overhaul, fixing location tagging functionality and filtering of locations.
