@@ -12,7 +12,7 @@ Contributors present:
 ####  Work done:
 
 
-And we assigned the work to do:
+We assigned the work to do for the following week:
 * Armando Campa Martínez: implement the help page to improve the usability
 * Francisco Manuel Fdez Suárez: implement the notifications and make it work
 * Sergio Fernández López: research the security of the restapi and change the log in function
