@@ -12,8 +12,8 @@ Contributors present:
 ####  Work done:
 We reviewed the work left for the project and we assigned the work to do for next week:
 * Armando Campa Martínez: Keep on working on the help page, if possible, design more tests
-* Francisco Manuel Fdez Suárez: 
-* Sergio Fernández López: Research about cors to improve security in the restapi. Usability to put just user and login with solid (in principle),test:e2e
+* Francisco Manuel Fdez Suárez: Usability to put only the username in the login, do test:e2e and fixing some messages.
+* Sergio Fernández López: Research about cors to improve security in the restapi. Usability to put just user and login,test:e2e
 * Sergio Riestra Iglesias: Improve code coverage through unitary tests.
 * Irene Bello Díaz:
 * Raúl Núñez García: investigate the Inrupt issue, webapp style overhaul, fixing location tagging functionality and filtering of locations.
