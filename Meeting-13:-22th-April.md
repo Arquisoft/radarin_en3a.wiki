@@ -15,5 +15,5 @@ We reviewed the work left for the project and we assigned the work to do for nex
 * Francisco Manuel Fdez Suárez: Usability to put only the username in the login, do test:e2e and fixing some messages.
 * Sergio Fernández López: Research about cors to improve security in the restapi. Usability to put just user and login,test:e2e
 * Sergio Riestra Iglesias: Improve code coverage through unitary tests.
-* Irene Bello Díaz:
+* Irene Bello Díaz: Remove the friends button in the location page, fix the error of the two notifications that appear, do a loading page for the user
 * Raúl Núñez García: investigate the Inrupt issue, webapp style overhaul, fixing location tagging functionality and filtering of locations.
