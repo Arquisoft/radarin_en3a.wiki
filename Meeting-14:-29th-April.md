@@ -29,7 +29,7 @@ We reviewed the work left for the project and we assigned the work to do for nex
 * Verify the use of login
 
 
-#### Who is doing what
+#### Who is doing what:
 * Armando Campa Martínez: 
 * Francisco Manuel Fdez Suárez: 
 * Sergio Fernández López: e2e tests
