@@ -19,7 +19,7 @@ We reviewed the work left for the project and we assigned the work to do for nex
 * monitoring and profiling the app
 * finish help page
 * Security of rest api
-* Make de looks of the app better
+* Make the looks of the app better
 * Solve little bug map
 * Documentation
 * Put the locations in the locations view (each minute)
