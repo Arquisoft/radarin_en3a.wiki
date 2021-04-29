@@ -35,4 +35,4 @@ We reviewed the work left for the project and we assigned the work to do for nex
 * Sergio Fernández López: e2e tests
 * Sergio Riestra Iglesias: 
 * Irene Bello Díaz: security rest api, documentation, presentation of the final project.
-* Raúl Núñez García: 
+* Raúl Núñez García: web improvements and load testing.
