@@ -32,7 +32,7 @@ We reviewed the work left for the project and we assigned the work to do for nex
 #### Who is doing what
 * Armando Campa Martínez: 
 * Francisco Manuel Fdez Suárez: 
-* Sergio Fernández López: 
+* Sergio Fernández López: e2e tests
 * Sergio Riestra Iglesias: 
 * Irene Bello Díaz: security rest api, documentation, presentation of the final project.
 * Raúl Núñez García: 
